@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+numba_cache_gp*/
+solutions_short_fam_1/
+SMOKE_*
+*.csv
+*.xlsx
+*.png
+instances/*.xml
+or_pas_validator
+.venv/
+.DS_Store
